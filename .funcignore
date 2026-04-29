@@ -1,0 +1,10 @@
+.git*
+.vscode
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+local.settings.json
+README.md
+Dockerfile
+.env

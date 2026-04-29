@@ -1,0 +1,29 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "PG_HOST": "amwealth-pg-prod-01.postgres.database.azure.com",
+    "PG_PORT": "5432",
+    "PG_DATABASE": "market_data",
+    "PG_USER": "market_service",
+    "PG_PASSWORD": "***",
+    "PG_SSLMODE": "require",
+
+    "SCREENER_MIN_MARKETCAP": "1000000000",
+    "SCREENER_REQUIRE_MEDIUM": "true",
+    "SCREENER_REQUIRE_LONG": "true",
+
+    "SMTP_HOST": "smtp.office365.com",
+    "SMTP_PORT": "587",
+    "SMTP_USE_TLS": "true",
+    "SMTP_USER": "alerts@company.ru",
+    "SMTP_PASSWORD": "***",
+    "SMTP_SENDER": "alerts@company.ru",
+    "EMAIL_RECIPIENTS": "analyst1@company.ru, analyst2@company.ru",
+
+    "AZURE_STORAGE_CONNECTION_STRING": "DefaultEndpointsProtocol=https;AccountName=...;AccountKey=...;EndpointSuffix=core.windows.net",
+    "AZURE_STORAGE_CONTAINER": "recommendations"
+  }
+}
